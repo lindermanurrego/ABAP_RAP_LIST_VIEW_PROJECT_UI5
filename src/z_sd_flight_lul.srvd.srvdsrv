@@ -1,0 +1,5 @@
+@EndUserText.label: 'Flight service'
+define service Z_SD_FLIGHT_LUL {
+  expose ZI_CONNECTION_LUL;
+  expose ZI_FLIGHT_TECH_LUL_R;
+}
